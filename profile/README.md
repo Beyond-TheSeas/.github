@@ -73,6 +73,13 @@ Les dépôts de mods sont privés.
 | [Resource Pack](https://github.com/Beyond-TheSeas/BTS-Resource-Pack) | Pack de textures officiel ; `start.bat` le compacte avec PackSquash. |
 | [Git Backup](https://github.com/Beyond-TheSeas/BTS-GitBackup) | Sauvegarde du serveur en archives locales, avec envoi SFTP possible. |
 
+**En développement / phase de test**
+
+| Dépôt | Description | Statut |
+| --- | --- | --- |
+| [BTS Melee](https://github.com/Beyond-TheSeas/BTS-melee) | Combat au corps à corps : combos au clic gauche propres à chaque arme, animations semi-procédurales et parade / garde. | 🚧 En développement / phase de test |
+| [BTS Photon 2](https://github.com/Beyond-TheSeas/BTS-photon-2) | Port de Photon 2 (effets visuels et éditeur de particules de KilaBash) sur Minecraft 1.12.2. | 🚧 En développement / phase de test |
+
 ### Plugins
 
 | Dépôt | Description | Accès |
@@ -148,6 +155,13 @@ Mod repositories are private.
 | [Launcher](https://github.com/Beyond-TheSeas/BTSLauncher) | Launcher: checks mods, updates the client and applies settings. |
 | [Resource Pack](https://github.com/Beyond-TheSeas/BTS-Resource-Pack) | Official texture pack; `start.bat` compresses it with PackSquash. |
 | [Git Backup](https://github.com/Beyond-TheSeas/BTS-GitBackup) | Server backups to local archives, with optional SFTP upload. |
+
+**In development / test phase**
+
+| Repository | Description | Status |
+| --- | --- | --- |
+| [BTS Melee](https://github.com/Beyond-TheSeas/BTS-melee) | Melee combat: per-weapon left-click combos, semi-procedural animations and parry / guard. | 🚧 In development / test phase |
+| [BTS Photon 2](https://github.com/Beyond-TheSeas/BTS-photon-2) | Port of Photon 2 (KilaBash's visual effects and particle editor) to Minecraft 1.12.2. | 🚧 In development / test phase |
 
 ### Plugins
 
